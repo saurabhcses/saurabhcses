@@ -7,15 +7,15 @@
 ---
 
 ### 🛠️ Services I Offer
-- **Full-Stack Web Applications:** End-to-end development with React, Node.js, Express, MongoDB & PostgreSQL
-- **Responsive Frontend & Landing Pages:** Clean, modern UI built with React, TypeScript, HTML5 & CSS3
-- **REST APIs & Backend Systems:** Secure authentication (JWT), database design, and API integration
-- **Deployment & Bug Fixing:** Production hosting on Vercel/Render and performance optimization
+- **Full-Stack Web Applications:** End-to-end development with React, TypeScript, Node.js, Express, PostgreSQL & MongoDB
+- **SaaS Dashboards & Admin Panels:** Role-based auth (JWT), analytics charts, server-side search/filter & CSV exports
+- **E-Commerce & Booking Platforms:** Product catalogs, cart/checkout flows, order tracking, and admin inventory management
+- **Modern Landing Pages:** Responsive, high-converting UI built with React, TypeScript & Tailwind CSS
 
 ---
 
 ### 💻 Tech Stack
-- **Frontend:** React.js, TypeScript, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3
+- **Frontend:** React.js, TypeScript, Tailwind CSS, Redux Toolkit, JavaScript (ES6+), HTML5, CSS3
 - **Backend:** Node.js, Express.js, REST APIs, JWT Authentication, Java (JDBC)
 - **Databases:** PostgreSQL, MongoDB, MySQL
 - **Tools & Deployment:** Git, GitHub, Vercel, Postman
@@ -23,13 +23,13 @@
 ---
 
 ### 🚀 Featured Projects
-| Project | Description | Tech Stack | Links |
+| Project | Description | Tech Stack | Code |
 | :--- | :--- | :--- | :--- |
-| **[MERN Todo App](https://github.com/saurabhcses/mern-todo-app)** | Full-stack task manager with JWT auth & REST API | React, Node.js, Express, MongoDB | [Code](https://github.com/saurabhcses/mern-todo-app) |
-| **[Social Media App](https://github.com/saurabhcses/social-media-app)** | Social platform UI with state management & routing | React, TypeScript, Redux Toolkit | [Code](https://github.com/saurabhcses/social-media-app) |
-| **[Frontend Todo App](https://github.com/saurabhcses/frontendtodo)** | Responsive React client integrated via Axios | React, Axios, JavaScript | [Live Demo](https://frontendtodo-eta.vercel.app) · [Code](https://github.com/saurabhcses/frontendtodo) |
-| **[Banking Management (JDBC)](https://github.com/saurabhcses/Banking-Management-Using-Jdbc)** | Console banking system for accounts & transactions | Core Java, JDBC, SQL | [Code](https://github.com/saurabhcses/Banking-Management-Using-Jdbc) |
-| **[Developer Portfolio](https://github.com/saurabhcses/portfolio)** | Personal portfolio showcasing skills & projects | HTML, CSS, JavaScript | [Code](https://github.com/saurabhcses/portfolio) |
+| **[ClientPulse CRM](https://github.com/saurabhcses/clientpulse-crm)** | Full-stack SaaS Admin Dashboard with RBAC, analytics & CSV export | React, TypeScript, Express, PostgreSQL | [View Repo](https://github.com/saurabhcses/clientpulse-crm) |
+| **[NovaCart Store](https://github.com/saurabhcses/novacart-store)** | Full-stack E-Commerce platform with cart, checkout & admin panel | React, TypeScript, Express, PostgreSQL | [View Repo](https://github.com/saurabhcses/novacart-store) |
+| **[PulseFlow SaaS](https://github.com/saurabhcses/pulseflow-saas)** | Conversion-focused SaaS landing page with interactive preview & pricing | React, TypeScript, Tailwind CSS | [View Repo](https://github.com/saurabhcses/pulseflow-saas) |
+| **[MERN Todo App](https://github.com/saurabhcses/mern-todo-app)** | Full-stack task manager with JWT auth & REST API | React, Node.js, Express, MongoDB | [View Repo](https://github.com/saurabhcses/mern-todo-app) |
+| **[Social Media App](https://github.com/saurabhcses/social-media-app)** | Social platform UI with state management & routing | React, TypeScript, Redux Toolkit | [View Repo](https://github.com/saurabhcses/social-media-app) |
 
 ---
 
