@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:7c3aed,100:06b6d4&height=210&section=header&text=Saurabh%20Mishra&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20(MERN%20%26%20PostgreSQL)%20%7C%20Open%20for%20Freelance&descAlignY=60&descSize=16" width="100%" alt="Saurabh Mishra Banner" />
+  <img src="./banner.svg" width="100%" alt="Saurabh Mishra Banner" />
+
+  <br /><br />
 
   <p>
     <a href="https://saurabh-mishra-portfolio-pied.vercel.app">
@@ -54,5 +56,5 @@ I help startups, agencies, and businesses build **fast, scalable, and production
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./footer.svg" width="100%" alt="Footer Banner" />
 </div>
